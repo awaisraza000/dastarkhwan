@@ -1,0 +1,2222 @@
+/* =========================================================
+   DASTARKHWAN — RESPONSIVE LAYOUT OVERRIDES
+   Applies to the original pages only. No backend or JS changes.
+   ========================================================= */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  width: 100%;
+  max-width: 100%;
+  scroll-padding-top: 82px;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: clip;
+}
+
+img,
+svg,
+video,
+canvas {
+  max-width: 100%;
+}
+
+button,
+a,
+input,
+select,
+textarea {
+  -webkit-tap-highlight-color: transparent;
+}
+
+input,
+select,
+textarea,
+button {
+  max-width: 100%;
+}
+
+/* -------------------- HOME PAGE -------------------- */
+@media (max-width: 760px) {
+  .container,
+  .section-container {
+    width: calc(100% - 32px);
+    max-width: 100%;
+  }
+
+  .site-header {
+    position: sticky;
+    top: 0;
+  }
+
+  .navbar {
+    min-height: 66px;
+    height: auto;
+    gap: 12px;
+  }
+
+  .brand {
+    min-width: 0;
+    max-width: calc(100% - 54px);
+    gap: 8px;
+  }
+
+  .brand-mark {
+    width: 38px;
+    height: 38px;
+  }
+
+  .brand-text {
+    min-width: 0;
+  }
+
+  .brand-text strong {
+    font-size: 13px;
+    letter-spacing: .5px;
+  }
+
+  .brand-text small {
+    max-width: 190px;
+    font-size: 6px;
+    line-height: 1.4;
+    letter-spacing: .45px;
+  }
+
+  .menu-toggle {
+    width: 42px;
+    height: 42px;
+    flex: 0 0 42px;
+    display: grid;
+    place-items: center;
+  }
+
+  .main-nav {
+    z-index: 1001;
+    max-height: calc(100dvh - 68px);
+    overflow-y: auto;
+  }
+
+  .hero-section {
+    padding: 48px 0 58px;
+  }
+
+  .hero-grid,
+  .about-grid,
+  .intro-inner {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .hero-content,
+  .hero-visual,
+  .about-content,
+  .about-visual {
+    min-width: 0;
+    width: 100%;
+  }
+
+  .hero-content h1 {
+    font-size: clamp(35px, 10vw, 52px);
+    line-height: 1.08;
+    overflow-wrap: anywhere;
+  }
+
+  .hero-description {
+    font-size: 14px;
+    line-height: 1.75;
+  }
+
+  .hero-actions {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 11px;
+  }
+
+  .hero-actions a {
+    width: 100%;
+    min-height: 48px;
+  }
+
+  .hero-image-wrap {
+    width: 100%;
+    max-width: 430px;
+    height: clamp(250px, 75vw, 360px);
+    margin-inline: auto;
+  }
+
+  .floating-note {
+    right: 5px;
+    max-width: min(220px, 72%);
+  }
+
+  .section-padding {
+    padding: 58px 0;
+  }
+
+  .section-heading h2,
+  .about-content h2 {
+    font-size: clamp(28px, 8vw, 38px);
+    line-height: 1.15;
+    overflow-wrap: anywhere;
+  }
+
+  .meal-grid,
+  .meals-grid,
+  .process-grid,
+  .footer-main,
+  .footer-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .meal-card,
+  .process-card {
+    min-width: 0;
+  }
+
+  .meal-image {
+    height: clamp(190px, 58vw, 250px);
+  }
+
+  .cta-box {
+    padding: 30px 20px;
+  }
+
+  .cta-box h2 {
+    font-size: clamp(25px, 7vw, 34px);
+    line-height: 1.2;
+  }
+
+  .footer-main {
+    gap: 25px;
+  }
+
+  .footer-bottom {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+}
+
+@media (max-width: 420px) {
+  .container,
+  .section-container {
+    width: calc(100% - 26px);
+  }
+
+  .brand-text small {
+    max-width: 165px;
+    font-size: 5.5px;
+  }
+
+  .hero-content h1 {
+    font-size: clamp(33px, 10vw, 42px);
+    letter-spacing: -1.5px;
+  }
+
+  .hero-image-wrap {
+    height: 245px;
+  }
+
+  .floating-note {
+    right: 0;
+    bottom: 18px;
+    padding: 9px;
+  }
+}
+
+/* -------------------- BOOKING PAGE -------------------- */
+.booking-page {
+  min-height: 100vh;
+  min-height: 100svh;
+}
+
+.booking-container,
+.booking-layout,
+.booking-intro,
+.booking-form-panel,
+.booking-form {
+  min-width: 0;
+}
+
+.booking-form input,
+.booking-form select,
+.booking-form textarea {
+  width: 100%;
+  min-width: 0;
+  font-size: 16px; /* avoids automatic zoom on iOS */
+}
+
+@media (max-width: 850px) {
+  .booking-page {
+    padding: 34px 0 48px;
+  }
+
+  .booking-container {
+    width: calc(100% - 36px);
+  }
+
+  .booking-layout {
+    grid-template-columns: minmax(0, 1fr);
+    border-radius: 22px;
+  }
+
+  .booking-intro {
+    padding: 32px 28px;
+  }
+
+  .booking-intro h1 {
+    margin-top: 18px;
+    font-size: clamp(34px, 8vw, 44px);
+    letter-spacing: -1.6px;
+  }
+
+  .booking-intro > p {
+    max-width: 100%;
+  }
+
+  .booking-illustration {
+    display: none;
+  }
+
+  .approval-note {
+    margin-top: 22px;
+  }
+
+  .booking-form-panel {
+    padding: 32px 28px;
+  }
+}
+
+@media (max-width: 520px) {
+  .booking-page {
+    padding: 22px 0 35px;
+  }
+
+  .booking-container {
+    width: calc(100% - 24px);
+  }
+
+  .booking-back {
+    margin-bottom: 17px;
+    min-height: 40px;
+  }
+
+  .booking-intro {
+    padding: 25px 20px;
+  }
+
+  .booking-intro h1 {
+    font-size: clamp(31px, 9vw, 38px);
+  }
+
+  .booking-form-panel {
+    padding: 25px 19px;
+  }
+
+  .booking-form-heading {
+    margin-bottom: 22px;
+  }
+
+  .booking-form-heading h2 {
+    font-size: 24px;
+  }
+
+  .booking-form {
+    gap: 16px;
+  }
+
+  .booking-form .form-row {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+  }
+
+  .booking-form .form-group input,
+  .booking-form .form-group select,
+  .booking-form .form-group textarea {
+    min-height: 48px;
+    padding: 12px;
+  }
+
+  .booking-consent {
+    padding: 12px;
+  }
+
+  .booking-consent label {
+    font-size: 11px;
+  }
+
+  .booking-submit {
+    min-height: 50px;
+    padding: 12px;
+    font-size: 11px;
+  }
+
+  .booking-footer {
+    line-height: 1.7;
+    padding-inline: 8px;
+  }
+}
+
+/* -------------------- LOGIN PAGE -------------------- */
+.auth-page {
+  min-height: 100vh;
+  min-height: 100svh;
+}
+
+.login-wrap,
+.login-visual,
+.login-panel {
+  min-width: 0;
+}
+
+.login-panel input {
+  width: 100%;
+  min-width: 0;
+  font-size: 16px;
+}
+
+@media (max-width: 680px) {
+  .auth-page > .navbar {
+    min-height: 66px;
+    height: auto;
+    padding: 10px 16px;
+    gap: 10px;
+  }
+
+  .auth-page .brand {
+    min-width: 0;
+    max-width: calc(100% - 145px);
+    gap: 8px;
+  }
+
+  .auth-page .brand-mark {
+    width: 36px;
+    height: 36px;
+    flex: 0 0 36px;
+  }
+
+  .auth-page .brand-text {
+    min-width: 0;
+  }
+
+  .auth-page .brand-text strong {
+    font-size: 12px;
+  }
+
+  .auth-page .brand-text small {
+    font-size: 5.5px;
+    line-height: 1.3;
+    letter-spacing: .4px;
+  }
+
+  .auth-page .nav-links {
+    flex: 0 0 auto;
+  }
+
+  .auth-page .nav-links .nav-cta {
+    min-height: 40px;
+    padding: 9px 11px;
+    font-size: 10px;
+    white-space: nowrap;
+  }
+
+  .login-wrap {
+    width: min(100% - 30px, 440px);
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 22px;
+    padding: 28px 0 34px;
+  }
+
+  .login-visual {
+    max-width: 100%;
+  }
+
+  .login-visual h1 {
+    font-size: clamp(34px, 10vw, 44px);
+    letter-spacing: -1.5px;
+  }
+
+  .login-visual > p {
+    max-width: 100%;
+    font-size: 12px;
+    line-height: 1.75;
+  }
+
+  .login-note {
+    max-width: 100%;
+    margin-top: 16px;
+  }
+
+  .login-panel {
+    width: 100%;
+    padding: 23px 19px;
+    border-radius: 17px;
+  }
+
+  .login-panel h2 {
+    font-size: 25px;
+  }
+
+  .auth-footer {
+    padding: 14px 15px;
+    text-align: center;
+  }
+}
+
+@media (max-width: 380px) {
+  .auth-page > .navbar {
+    padding-inline: 12px;
+  }
+
+  .auth-page .brand {
+    max-width: calc(100% - 130px);
+  }
+
+  .auth-page .brand-text small {
+    max-width: 145px;
+    overflow-wrap: anywhere;
+  }
+
+  .login-wrap {
+    width: calc(100% - 26px);
+  }
+
+  .login-panel {
+    padding: 20px 15px;
+  }
+}
+
+/* -------------------- DASHBOARD -------------------- */
+.dashboard,
+.main-area,
+.page-content,
+.booking-grid,
+.management-section,
+.management-card {
+  min-width: 0;
+}
+
+@media (max-width: 900px) {
+  .dashboard {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .main-area {
+    grid-column: 1;
+  }
+
+  .page-content {
+    padding: 26px 24px 22px;
+  }
+
+  .topbar {
+    padding-inline: 24px;
+  }
+
+  .stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .booking-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 760px) {
+  .dashboard {
+    display: block;
+    min-height: 100svh;
+  }
+
+  .sidebar {
+    z-index: 120;
+    width: min(285px, 86vw);
+    max-width: 86vw;
+    height: 100vh;
+    height: 100dvh;
+    padding: 22px 16px 16px;
+    transform: translateX(-105%);
+  }
+
+  .sidebar.open {
+    transform: translateX(0);
+  }
+
+  .sidebar-overlay {
+    z-index: 110;
+  }
+
+  .main-area {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .topbar {
+    min-height: 68px;
+    padding: 10px 14px;
+    gap: 10px;
+  }
+
+  .topbar-left {
+    min-width: 0;
+    gap: 10px;
+  }
+
+  .topbar-left > div {
+    min-width: 0;
+  }
+
+  .topbar h1 {
+    font-size: clamp(15px, 4.4vw, 19px);
+    line-height: 1.25;
+    letter-spacing: -.4px;
+  }
+
+  .breadcrumb {
+    font-size: 8px;
+  }
+
+  .mobile-menu {
+    width: 40px;
+    height: 40px;
+    flex: 0 0 40px;
+  }
+
+  .topbar-right {
+    flex: 0 0 auto;
+    gap: 5px;
+  }
+
+  .profile {
+    padding: 3px;
+  }
+
+  .profile-details,
+  .date-display {
+    display: none;
+  }
+
+  .profile-avatar {
+    width: 35px;
+    height: 35px;
+  }
+
+  .page-content {
+    width: 100%;
+    padding: 18px 14px 20px;
+  }
+
+  .welcome-panel {
+    min-height: 0;
+    padding: 22px 18px;
+    gap: 12px;
+    border-radius: 18px;
+  }
+
+  .welcome-content {
+    min-width: 0;
+  }
+
+  .welcome-content h2 {
+    font-size: clamp(21px, 6vw, 27px);
+    line-height: 1.2;
+    overflow-wrap: anywhere;
+  }
+
+  .welcome-content p {
+    font-size: 11px;
+    line-height: 1.65;
+  }
+
+  .welcome-illustration {
+    width: clamp(62px, 19vw, 94px);
+    height: clamp(62px, 19vw, 94px);
+    flex: 0 0 auto;
+  }
+
+  .stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+    margin-top: 15px;
+  }
+
+  .stat-card {
+    min-width: 0;
+    padding: 13px 12px;
+    border-radius: 13px;
+  }
+
+  .stat-top {
+    align-items: flex-start;
+    gap: 6px;
+  }
+
+  .stat-top > span {
+    max-width: 100%;
+    font-size: 9px;
+    line-height: 1.4;
+  }
+
+  .stat-icon {
+    width: 29px;
+    height: 29px;
+    flex: 0 0 29px;
+  }
+
+  .stat-card > strong {
+    font-size: clamp(22px, 6vw, 27px);
+  }
+
+  .bookings-section,
+  .management-section {
+    margin-top: 26px;
+  }
+
+  .section-heading {
+    align-items: flex-start;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+
+  .section-heading h2 {
+    font-size: 19px;
+    line-height: 1.25;
+  }
+
+  .section-heading p {
+    font-size: 10px;
+    line-height: 1.5;
+  }
+
+  .booking-toolbar {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 8px;
+    padding: 9px;
+  }
+
+  .search-box {
+    grid-column: 1 / -1;
+    width: 100%;
+    min-width: 0;
+  }
+
+  .booking-toolbar select {
+    width: 100%;
+    min-width: 0;
+    height: 42px;
+    padding-inline: 9px 22px;
+    font-size: 10px;
+  }
+
+  .booking-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+  }
+
+  .booking-card {
+    min-width: 0;
+    padding: 15px;
+    overflow-wrap: anywhere;
+  }
+
+  .booking-card button,
+  .booking-card .refresh-button {
+    min-height: 42px;
+  }
+
+  .management-card,
+  .staff-create-card,
+  .staff-list-card,
+  .account-settings-card {
+    width: 100%;
+    padding: 16px;
+    gap: 17px;
+    border-radius: 14px;
+  }
+
+  .management-card {
+    flex-wrap: wrap;
+    align-items: flex-start;
+  }
+
+  .management-info {
+    min-width: 0;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .management-info > div:last-child {
+    min-width: 0;
+  }
+
+  .management-info p {
+    max-width: none;
+    overflow-wrap: anywhere;
+  }
+
+  .staff-form,
+  .staff-form-grid {
+    width: 100%;
+    min-width: 0;
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .staff-field,
+  .staff-field input,
+  .staff-field select,
+  .staff-field textarea {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .staff-field input,
+  .staff-field select,
+  .staff-field textarea {
+    min-height: 46px;
+    font-size: 16px;
+  }
+
+  .staff-list-item {
+    min-width: 0;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .staff-list-item > * {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+
+  .account-settings-card .refresh-button,
+  .staff-create-card .refresh-button {
+    width: 100%;
+    min-height: 46px;
+    justify-content: center;
+  }
+
+  .dashboard-footer {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+    margin-top: 26px;
+    padding: 16px 0;
+    line-height: 1.6;
+  }
+}
+
+@media (max-width: 420px) {
+  .topbar {
+    padding-inline: 10px;
+  }
+
+  .topbar h1 {
+    font-size: 15px;
+  }
+
+  .page-content {
+    padding-inline: 11px;
+  }
+
+  .welcome-panel {
+    padding: 18px 14px;
+  }
+
+  .welcome-illustration {
+    width: 58px;
+    height: 58px;
+  }
+
+  .stat-card {
+    padding: 11px 9px;
+  }
+
+  .booking-toolbar {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .search-box {
+    grid-column: auto;
+  }
+
+  .management-card,
+  .staff-create-card,
+  .staff-list-card,
+  .account-settings-card {
+    padding: 13px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: .01ms !important;
+    transition-duration: .01ms !important;
+  }
+}
+
+
+/* ==========================================
+   DASTARKHWAN — COMPACT MOBILE EXPERIENCE
+   Desktop design remains unchanged.
+========================================== */
+
+@media screen and (max-width: 600px) {
+
+  html {
+    font-size: 14px;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    overflow-x: hidden;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+
+  /* HOME PAGE */
+
+  .container,
+  .section-container {
+    width: calc(100% - 28px);
+    margin-inline: auto;
+  }
+
+  .navbar {
+    min-height: 58px;
+    padding: 8px 12px;
+  }
+
+  .brand-mark {
+    width: 34px;
+    height: 34px;
+  }
+
+  .brand-text strong {
+    font-size: 12px;
+  }
+
+  .hero-section {
+    padding: 30px 0 38px;
+  }
+
+  .hero-content h1 {
+    font-size: clamp(30px, 8vw, 39px);
+    line-height: 1.13;
+  }
+
+  .hero-description {
+    font-size: 13px;
+    line-height: 1.65;
+  }
+
+  .hero-actions {
+    gap: 9px;
+  }
+
+  .hero-actions a {
+    min-height: 43px;
+    font-size: 12px;
+  }
+
+  .hero-image-wrap {
+    height: 230px;
+    border-radius: 16px;
+  }
+
+  .section-padding {
+    padding-top: 38px;
+    padding-bottom: 38px;
+  }
+
+  .section-heading h2,
+  .about-content h2 {
+    font-size: 27px;
+    line-height: 1.2;
+  }
+
+  .meal-card,
+  .process-card {
+    border-radius: 14px;
+  }
+
+  .meal-image {
+    height: 175px;
+  }
+
+  .cta-box {
+    padding: 24px 16px;
+    border-radius: 16px;
+  }
+
+  /* BOOKING PAGE */
+
+  .booking-page {
+    padding: 16px 0 25px;
+  }
+
+  .booking-container {
+    width: calc(100% - 22px);
+  }
+
+  .booking-layout {
+    border-radius: 16px;
+    overflow: hidden;
+  }
+
+  .booking-intro {
+    padding: 22px 17px;
+  }
+
+  .booking-intro h1 {
+    font-size: 29px;
+    line-height: 1.2;
+  }
+
+  .booking-intro > p {
+    font-size: 12px;
+    line-height: 1.6;
+  }
+
+  .booking-form-panel {
+    padding: 21px 16px;
+  }
+
+  .booking-form-heading h2 {
+    font-size: 21px;
+  }
+
+  .booking-form {
+    gap: 13px;
+  }
+
+  .booking-form .form-group label {
+    font-size: 12px;
+  }
+
+  .booking-form .form-group input,
+  .booking-form .form-group select,
+  .booking-form .form-group textarea {
+    min-height: 44px;
+    padding: 10px 11px;
+    font-size: 16px;
+    border-radius: 9px;
+  }
+
+  .booking-submit {
+    min-height: 46px;
+    font-size: 12px;
+  }
+
+  /* LOGIN PAGE */
+
+  .login-wrap {
+    width: calc(100% - 28px);
+    gap: 17px;
+    padding: 20px 0 25px;
+  }
+
+  .login-visual h1 {
+    font-size: clamp(29px, 8vw, 37px);
+    line-height: 1.15;
+  }
+
+  .login-visual > p {
+    font-size: 12px;
+    line-height: 1.6;
+  }
+
+  .login-note {
+    padding: 12px;
+  }
+
+  .login-panel {
+    padding: 20px 16px;
+    border-radius: 15px;
+  }
+
+  .login-panel h2 {
+    font-size: 22px;
+  }
+
+  .login-panel input {
+    min-height: 44px;
+    font-size: 16px;
+  }
+
+  .login-panel .btn {
+    min-height: 45px;
+    font-size: 12px;
+  }
+
+  /* DASHBOARD */
+
+  .dashboard {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .topbar {
+    min-height: 58px;
+    padding: 8px 11px;
+  }
+
+  .topbar h1 {
+    font-size: 16px;
+  }
+
+  .breadcrumb {
+    font-size: 9px;
+  }
+
+  .mobile-menu {
+    width: 36px;
+    height: 36px;
+  }
+
+  .profile-avatar {
+    width: 32px;
+    height: 32px;
+  }
+
+  .page-content {
+    padding: 14px 11px 20px;
+  }
+
+  .welcome-panel {
+    min-height: auto;
+    padding: 17px 14px;
+    gap: 9px;
+    border-radius: 15px;
+  }
+
+  .welcome-content h2 {
+    font-size: 21px;
+    line-height: 1.2;
+  }
+
+  .welcome-content p {
+    font-size: 12px;
+    line-height: 1.55;
+  }
+
+  .welcome-illustration {
+    width: 60px;
+    height: 60px;
+  }
+
+  .welcome-button {
+    min-height: 39px;
+    font-size: 11px;
+  }
+
+  .stats-grid {
+    gap: 8px;
+    margin-top: 12px;
+  }
+
+  .stat-card {
+    padding: 11px 9px;
+    border-radius: 11px;
+  }
+
+  .stat-top > span {
+    font-size: 10px;
+  }
+
+  .stat-icon {
+    width: 26px;
+    height: 26px;
+  }
+
+  .stat-card > strong {
+    font-size: 23px;
+    margin-top: 8px;
+  }
+
+  .stat-card > small {
+    font-size: 10px;
+  }
+
+  .bookings-section,
+  .management-section {
+    margin-top: 22px;
+  }
+
+  .section-heading h2 {
+    font-size: 18px;
+  }
+
+  .section-heading p {
+    font-size: 11px;
+  }
+
+  .booking-toolbar {
+    padding: 8px;
+    gap: 7px;
+  }
+
+  .search-box input,
+  .booking-toolbar select {
+    min-height: 40px;
+    font-size: 13px;
+  }
+
+  .booking-grid {
+    gap: 10px;
+  }
+
+  .booking-card {
+    padding: 13px;
+    border-radius: 12px;
+  }
+
+  .booking-card h3 {
+    font-size: 14px;
+  }
+
+  .booking-card p {
+    font-size: 12px;
+    line-height: 1.5;
+  }
+
+  .booking-card button {
+    min-height: 40px;
+    font-size: 11px;
+  }
+
+  .management-card,
+  .staff-create-card,
+  .staff-list-card,
+  .account-settings-card {
+    padding: 14px;
+    border-radius: 12px;
+    gap: 13px;
+  }
+
+  .management-info strong {
+    font-size: 14px;
+  }
+
+  .management-info p {
+    font-size: 12px;
+  }
+
+  .staff-field label {
+    font-size: 12px;
+  }
+
+  .staff-field input,
+  .staff-field select,
+  .staff-field textarea {
+    min-height: 44px;
+    font-size: 16px;
+  }
+
+  .dashboard-footer {
+    font-size: 10px;
+    padding: 14px 0;
+  }
+}
+
+/* EXTRA SMALL PHONES */
+
+@media screen and (max-width: 380px) {
+
+  .container,
+  .section-container {
+    width: calc(100% - 22px);
+  }
+
+  .hero-content h1 {
+    font-size: 30px;
+  }
+
+  .hero-image-wrap {
+    height: 205px;
+  }
+
+  .stats-grid {
+    gap: 7px;
+  }
+
+  .stat-card {
+    padding: 9px 7px;
+  }
+
+  .stat-top > span {
+    font-size: 9px;
+  }
+
+  .stat-card > strong {
+    font-size: 21px;
+  }
+
+  .page-content {
+    padding-inline: 9px;
+  }
+
+  .welcome-panel {
+    padding: 14px 11px;
+  }
+
+  .booking-form-panel {
+    padding-inline: 13px;
+  }
+
+  .login-panel {
+    padding-inline: 14px;
+  }
+}
+
+
+/* REMEMBER ME — MOBILE FIX */
+
+.remember-me,
+.remember-row,
+.form-options {
+  display: flex;
+  align-items: center;
+  flex-wrap: nowrap;
+  gap: 9px;
+}
+
+.remember-me label,
+.remember-row label,
+.form-options label {
+  display: inline-flex;
+  align-items: center;
+  white-space: nowrap;
+  width: auto;
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.2;
+}
+
+.remember-me input[type="checkbox"],
+.remember-row input[type="checkbox"],
+.form-options input[type="checkbox"] {
+  flex: 0 0 18px;
+  width: 18px;
+  height: 18px;
+  margin: 0;
+}
+
+
+/* MOBILE — CHECKBOX AREA FIX */
+
+@media (max-width: 600px) {
+
+  .booking-form input[type="checkbox"] {
+    width: 18px !important;
+    height: 18px !important;
+    min-height: 18px !important;
+    flex: 0 0 18px !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  .booking-form .checkbox-group,
+  .booking-form .form-checkbox,
+  .booking-form .consent-box,
+  .booking-form .terms-checkbox {
+    display: flex !important;
+    align-items: flex-start !important;
+    justify-content: flex-start !important;
+    gap: 10px !important;
+    width: 100% !important;
+    height: auto !important;
+    min-height: 0 !important;
+    padding: 12px !important;
+    margin: 12px 0 !important;
+    background: transparent !important;
+    border-radius: 10px !important;
+  }
+
+  .booking-form .checkbox-group label,
+  .booking-form .form-checkbox label,
+  .booking-form .consent-box label,
+  .booking-form .terms-checkbox label {
+    display: block !important;
+    width: auto !important;
+    flex: 1 !important;
+    font-size: 12px !important;
+    line-height: 1.6 !important;
+    white-space: normal !important;
+  }
+}
+
+
+/* =================================
+   STAFF LOGIN — MOBILE FINAL FIX
+================================= */
+
+@media screen and (max-width: 600px) {
+
+  /* Login input fields */
+  .login-panel input:not([type="checkbox"]) {
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+    font-size: 14px !important;
+    padding-right: 38px !important;
+  }
+
+  /* Remember checkbox */
+  .login-panel input[type="checkbox"] {
+    appearance: auto !important;
+    -webkit-appearance: checkbox !important;
+    width: 19px !important;
+    height: 19px !important;
+    min-width: 19px !important;
+    min-height: 19px !important;
+    max-width: 19px !important;
+    max-height: 19px !important;
+    flex: 0 0 19px !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    border: initial !important;
+    box-shadow: none !important;
+  }
+
+  /* Remember text */
+  .login-panel label:has(input[type="checkbox"]) {
+    display: flex !important;
+    align-items: center !important;
+    gap: 9px !important;
+    width: fit-content !important;
+    font-size: 12px !important;
+    line-height: 1.3 !important;
+    white-space: nowrap !important;
+  }
+
+  /* Remember section */
+  .login-panel .remember-me,
+  .login-panel .remember-row,
+  .login-panel .form-options {
+    display: flex !important;
+    align-items: center !important;
+    gap: 9px !important;
+    min-height: 30px !important;
+  }
+}
+
+
+/* =========================================
+   DASTARKHWAN — COMPLETE MOBILE COMPACT MODE
+   Desktop remains unchanged
+========================================= */
+
+@media screen and (max-width: 600px) {
+
+  /* Scale the complete website */
+  body {
+    zoom: 0.88;
+    overflow-x: hidden;
+  }
+
+  html {
+    overflow-x: hidden;
+  }
+
+  /* Main text */
+  h1 {
+    font-size: 30px !important;
+    line-height: 1.18 !important;
+  }
+
+  h2 {
+    font-size: 23px !important;
+    line-height: 1.25 !important;
+  }
+
+  h3 {
+    font-size: 17px !important;
+  }
+
+  p {
+    font-size: 12px;
+    line-height: 1.6;
+  }
+
+  /* Header and navigation */
+  header,
+  .navbar,
+  .topbar {
+    min-height: 52px;
+  }
+
+  .navbar {
+    padding: 7px 10px !important;
+  }
+
+  .brand-mark {
+    width: 32px !important;
+    height: 32px !important;
+  }
+
+  .brand-text strong {
+    font-size: 12px !important;
+  }
+
+  /* Buttons */
+  button,
+  .btn,
+  a.btn {
+    min-height: 38px;
+    font-size: 12px !important;
+    padding: 9px 13px;
+  }
+
+  /* Cards */
+  .card,
+  .login-panel,
+  .booking-card,
+  .management-card,
+  .stat-card {
+    border-radius: 13px !important;
+  }
+
+  .login-panel,
+  .management-card {
+    padding: 17px !important;
+  }
+
+  /* Forms */
+  input:not([type="checkbox"]),
+  select,
+  textarea {
+    font-size: 14px !important;
+    min-height: 40px;
+  }
+
+  /* Images */
+  img {
+    max-width: 100%;
+    object-fit: cover;
+  }
+
+  /* Section spacing */
+  section {
+    scroll-margin-top: 60px;
+  }
+
+  .section-padding {
+    padding-top: 28px !important;
+    padding-bottom: 28px !important;
+  }
+
+  /* Dashboard */
+  .page-content {
+    padding: 12px !important;
+  }
+
+  .welcome-panel {
+    padding: 14px !important;
+  }
+
+  .stats-grid {
+    gap: 8px !important;
+  }
+
+  .booking-grid {
+    gap: 9px !important;
+  }
+}
+
+/* Smaller phones */
+@media screen and (max-width: 380px) {
+  body {
+    zoom: 0.84;
+  }
+}
+body {
+  zoom: 0.88;
+}
+
+@media screen and (max-width: 380px) {
+  body {
+    zoom: 0.84;
+  }
+}
+
+
+/* =========================================
+   DASTARKHWAN HOMEPAGE — MOBILE REFINEMENT
+========================================= */
+
+@media screen and (max-width: 600px) {
+
+  body {
+    overflow-x: hidden;
+  }
+
+  /* Main container */
+  .container,
+  .section-container {
+    width: calc(100% - 32px) !important;
+    max-width: 100% !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+  }
+
+  /* Hero section */
+  .hero-section {
+    padding: 30px 0 38px !important;
+  }
+
+  .hero-content {
+    width: 100%;
+  }
+
+  .hero-content h1 {
+    font-size: 34px !important;
+    line-height: 1.13 !important;
+    letter-spacing: -1px !important;
+    margin-bottom: 16px !important;
+  }
+
+  .hero-description {
+    font-size: 15px !important;
+    line-height: 1.6 !important;
+    margin-bottom: 22px !important;
+  }
+
+  /* Hero buttons */
+  .hero-actions {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 10px !important;
+    width: 100% !important;
+  }
+
+  .hero-actions a {
+    width: 100% !important;
+    min-height: 50px !important;
+    padding: 12px 16px !important;
+    font-size: 14px !important;
+    border-radius: 14px !important;
+    box-sizing: border-box !important;
+  }
+
+  /* Trust feature */
+  .hero-feature,
+  .hero-benefit {
+    margin-top: 24px !important;
+    gap: 12px !important;
+  }
+
+  .hero-feature strong,
+  .hero-benefit strong {
+    font-size: 14px !important;
+  }
+
+  .hero-feature p,
+  .hero-benefit p {
+    font-size: 12px !important;
+  }
+
+  /* Hero image */
+  .hero-image-wrap {
+    width: 100% !important;
+    height: 280px !important;
+    margin-top: 30px !important;
+    border-radius: 18px !important;
+  }
+
+  .hero-image-wrap img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+  }
+
+  /* Floating image cards */
+  .floating-card {
+    max-width: 78% !important;
+    padding: 11px !important;
+    border-radius: 15px !important;
+  }
+
+  .floating-card strong {
+    font-size: 13px !important;
+  }
+
+  .floating-card p {
+    font-size: 11px !important;
+  }
+
+  /* Purpose section */
+  .purpose-section {
+    padding: 42px 0 !important;
+  }
+
+  .purpose-section h2,
+  .about-content h2 {
+    font-size: 30px !important;
+    line-height: 1.25 !important;
+    letter-spacing: -0.5px !important;
+  }
+
+  .purpose-section p,
+  .about-content p {
+    font-size: 14px !important;
+    line-height: 1.6 !important;
+  }
+
+  .purpose-section a {
+    font-size: 14px !important;
+  }
+
+  /* Other sections */
+  .section-padding {
+    padding-top: 38px !important;
+    padding-bottom: 38px !important;
+  }
+
+  .section-heading {
+    margin-bottom: 22px !important;
+  }
+
+  .section-heading h2 {
+    font-size: 27px !important;
+    line-height: 1.25 !important;
+  }
+
+  /* Food and feature images */
+  .about-image,
+  .feature-image,
+  .meal-image {
+    height: 240px !important;
+    border-radius: 17px !important;
+    overflow: hidden;
+  }
+
+  .about-image img,
+  .feature-image img,
+  .meal-image img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+  }
+
+  /* Cards */
+  .meal-card,
+  .process-card {
+    padding: 14px !important;
+    border-radius: 14px !important;
+  }
+
+  /* General text */
+  .eyebrow {
+    font-size: 10px !important;
+    letter-spacing: 2px !important;
+  }
+
+  /* Prevent oversized elements */
+  * {
+    max-width: 100%;
+  }
+}
+
+/* Extra small mobile screens */
+@media screen and (max-width: 380px) {
+
+  .hero-content h1 {
+    font-size: 30px !important;
+  }
+
+  .hero-description {
+    font-size: 14px !important;
+  }
+
+  .purpose-section h2,
+  .about-content h2 {
+    font-size: 26px !important;
+  }
+
+  .hero-image-wrap {
+    height: 235px !important;
+  }
+
+  .about-image,
+  .feature-image,
+  .meal-image {
+    height: 210px !important;
+  }
+}
+
+
+/* =================================
+   DASTARKHWAN — STICKY HEADER FIX
+   Desktop + Mobile
+================================= */
+
+/* Main website header */
+header,
+.navbar,
+.site-header,
+.main-header {
+  position: sticky !important;
+  top: 0 !important;
+  z-index: 9999 !important;
+  background: rgba(250, 249, 247, 0.97) !important;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+/* Header should stay above page content */
+header,
+.navbar {
+  isolation: isolate;
+}
+
+/* Prevent sticky header from being clipped */
+body {
+  overflow-x: clip;
+}
+
+/* Smooth anchor scrolling */
+html {
+  scroll-padding-top: 85px;
+}
+
+
+/* Remember me — single line fix */
+
+.login-panel .remember-me,
+.login-panel .remember-row,
+.login-panel .form-options {
+  display: flex !important;
+  align-items: center !important;
+  flex-direction: row !important;
+  flex-wrap: nowrap !important;
+  gap: 9px !important;
+}
+
+.login-panel .remember-me label,
+.login-panel .remember-row label,
+.login-panel .form-options label {
+  white-space: nowrap !important;
+  width: auto !important;
+  display: inline-block !important;
+  font-size: 12px !important;
+  line-height: 1.2 !important;
+}
+
+.login-panel input[type="checkbox"] {
+  width: 18px !important;
+  height: 18px !important;
+  min-height: 18px !important;
+  flex-shrink: 0 !important;
+}
+
+
+/* =================================
+   LOGIN PAGE — COMPACT MOBILE SIZE
+================================= */
+
+@media screen and (max-width: 600px) {
+
+  .login-wrap {
+    width: calc(100% - 36px) !important;
+    max-width: 420px !important;
+    margin: 12px auto !important;
+    padding: 12px 0 20px !important;
+    gap: 14px !important;
+  }
+
+  .login-visual {
+    padding: 12px 2px !important;
+  }
+
+  .login-visual h1 {
+    font-size: 27px !important;
+    line-height: 1.15 !important;
+    margin: 12px 0 !important;
+  }
+
+  .login-visual > p {
+    font-size: 12px !important;
+    line-height: 1.5 !important;
+    margin-bottom: 14px !important;
+  }
+
+  .login-note {
+    padding: 11px !important;
+    gap: 9px !important;
+    border-radius: 12px !important;
+  }
+
+  .login-note strong {
+    font-size: 12px !important;
+  }
+
+  .login-note p {
+    font-size: 10px !important;
+  }
+
+  .login-panel {
+    width: 100% !important;
+    max-width: 100% !important;
+    padding: 19px 16px !important;
+    border-radius: 16px !important;
+    box-sizing: border-box !important;
+  }
+
+  .login-panel h2 {
+    font-size: 22px !important;
+    margin: 12px 0 8px !important;
+  }
+
+  .login-panel > p {
+    font-size: 12px !important;
+    line-height: 1.5 !important;
+  }
+
+  .login-panel label {
+    font-size: 11px !important;
+  }
+
+  .login-panel input:not([type="checkbox"]) {
+    height: 43px !important;
+    min-height: 43px !important;
+    font-size: 14px !important;
+    padding: 0 12px !important;
+  }
+
+  .login-panel .remember-me,
+  .login-panel .remember-row,
+  .login-panel .form-options {
+    margin: 9px 0 !important;
+    gap: 8px !important;
+  }
+
+  .login-panel button,
+  .login-panel .btn {
+    min-height: 43px !important;
+    font-size: 12px !important;
+    border-radius: 10px !important;
+  }
+
+  .login-panel .login-footer,
+  .login-panel .security-note {
+    padding: 10px !important;
+    margin-top: 12px !important;
+    font-size: 10px !important;
+  }
+
+  .login-visual img {
+    max-height: 42px;
+    width: auto;
+  }
+}
+
+/* Extra small phones */
+@media screen and (max-width: 380px) {
+
+  .login-wrap {
+    width: calc(100% - 28px) !important;
+  }
+
+  .login-visual h1 {
+    font-size: 24px !important;
+  }
+
+  .login-panel {
+    padding: 16px 13px !important;
+  }
+}
+
+
+
+/* =====================================
+   LOGIN — USERNAME & PASSWORD ICON FIX
+===================================== */
+
+@media screen and (max-width: 600px) {
+
+  .login-panel .field .input-icon {
+    position: relative !important;
+    display: flex !important;
+    align-items: center !important;
+    width: 100% !important;
+    height: 44px !important;
+  }
+
+  /* Username and password left icons */
+  .login-panel .field .input-icon > svg:first-child {
+    position: absolute !important;
+    left: 15px !important;
+    top: 50% !important;
+    transform: translateY(-50%) !important;
+    width: 17px !important;
+    height: 17px !important;
+    z-index: 2 !important;
+    pointer-events: none !important;
+  }
+
+  /* Input text and placeholder */
+  .login-panel .field .input-icon input {
+    display: block !important;
+    width: 100% !important;
+    height: 44px !important;
+    min-height: 44px !important;
+    padding: 0 42px 0 46px !important;
+    margin: 0 !important;
+    box-sizing: border-box !important;
+    font-size: 14px !important;
+    line-height: normal !important;
+    text-indent: 0 !important;
+  }
+
+  /* Password eye button */
+  .login-panel .field .input-icon .toggle-password {
+    position: absolute !important;
+    right: 9px !important;
+    top: 50% !important;
+    left: auto !important;
+    transform: translateY(-50%) !important;
+    width: 30px !important;
+    height: 30px !important;
+    min-height: 30px !important;
+    padding: 5px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    z-index: 3 !important;
+  }
+
+  .login-panel .field .input-icon .toggle-password svg {
+    position: static !important;
+    width: 18px !important;
+    height: 18px !important;
+    transform: none !important;
+  }
+}
+
+
+
+/* =========================================
+   DASTARKHWAN ABOUT SECTION
+   MOBILE RESPONSIVE FIX
+========================================= */
+
+@media screen and (max-width: 600px) {
+
+  /* About section layout */
+  .about-section {
+    padding: 38px 0 !important;
+    overflow: hidden;
+  }
+
+  .about-grid {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+    gap: 28px !important;
+    width: calc(100% - 32px) !important;
+    margin: 0 auto !important;
+  }
+
+  /* Image container */
+  .about-visual {
+    position: relative !important;
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    height: auto !important;
+    min-height: 0 !important;
+    aspect-ratio: 1 / 1 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    overflow: visible !important;
+    box-sizing: border-box !important;
+  }
+
+  /* Food image */
+  .about-visual > img {
+    display: block !important;
+    width: 100% !important;
+    height: 100% !important;
+    aspect-ratio: 1 / 1 !important;
+    object-fit: cover !important;
+    object-position: center !important;
+    border-radius: 17px !important;
+  }
+
+  /* Purple circular stamp */
+  .about-visual .about-stamp {
+    position: absolute !important;
+    right: -7px !important;
+    bottom: 16px !important;
+    left: auto !important;
+    top: auto !important;
+
+    width: 105px !important;
+    height: 105px !important;
+    min-width: 105px !important;
+    min-height: 105px !important;
+
+    padding: 10px !important;
+    margin: 0 !important;
+
+    border-radius: 50% !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 5px !important;
+
+    text-align: center !important;
+    box-sizing: border-box !important;
+    z-index: 5 !important;
+  }
+
+  .about-stamp span {
+    font-size: 8px !important;
+    line-height: 1.2 !important;
+    letter-spacing: 1px !important;
+  }
+
+  .about-stamp strong {
+    font-size: 12px !important;
+    line-height: 1.2 !important;
+    white-space: nowrap !important;
+  }
+
+  /* About text */
+  .about-content {
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+
+  .about-content h2 {
+    font-size: 28px !important;
+    line-height: 1.25 !important;
+    margin: 12px 0 !important;
+  }
+
+  .about-content p {
+    font-size: 13px !important;
+    line-height: 1.65 !important;
+    margin-bottom: 13px !important;
+  }
+
+  .about-content .primary-button {
+    min-height: 44px !important;
+    font-size: 13px !important;
+  }
+}
+
+/* Extra small phones */
+@media screen and (max-width: 380px) {
+
+  .about-grid {
+    width: calc(100% - 26px) !important;
+  }
+
+  .about-visual .about-stamp {
+    width: 88px !important;
+    height: 88px !important;
+    min-width: 88px !important;
+    min-height: 88px !important;
+    right: -5px !important;
+  }
+
+  .about-stamp strong {
+    font-size: 10px !important;
+  }
+
+  .about-content h2 {
+    font-size: 25px !important;
+  }
+}
+
+
+/* LOGIN SVG BRAND LOGO */
+
+.brand-mark {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.brand-mark .brand-logo {
+    display: block;
+    width: 100%;
+    height: 100%;
+    max-width: 100%;
+    object-fit: contain;
+}
+
+@media (max-width: 600px) {
+    .brand-mark {
+        width: 38px;
+        height: 38px;
+        flex-shrink: 0;
+    }
+
+    .brand-mark .brand-logo {
+        width: 100%;
+        height: 100%;
+    }
+}
+
+
+/* LOGO — MATCH EXISTING BRAND ICON SIZE */
+
+.brand-mark {
+    width: 42px !important;
+    height: 42px !important;
+    min-width: 42px !important;
+    min-height: 42px !important;
+    flex: 0 0 42px !important;
+    padding: 5px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    overflow: hidden !important;
+    box-sizing: border-box !important;
+}
+
+.brand-mark .brand-logo {
+    display: block !important;
+    width: 100% !important;
+    height: 100% !important;
+    max-width: 100% !important;
+    max-height: 100% !important;
+    object-fit: contain !important;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .brand-mark {
+        width: 34px !important;
+        height: 34px !important;
+        min-width: 34px !important;
+        min-height: 34px !important;
+        flex-basis: 34px !important;
+        padding: 4px !important;
+    }
+}
+

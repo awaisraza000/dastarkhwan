@@ -1,0 +1,701 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#faf9f7">
+
+  <title>Sponsor a Meal | DASTARKHWAN</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+
+  <style>
+    .booking-page {
+      min-height: 100vh;
+      padding: 65px 0 90px;
+      background:
+        radial-gradient(circle at 5% 10%, #eeeafa 0, transparent 25%),
+        radial-gradient(circle at 95% 80%, #e5f3eb 0, transparent 25%),
+        #faf9f7;
+    }
+
+    .booking-container {
+      width: min(1100px, calc(100% - 48px));
+      margin: auto;
+    }
+
+    .booking-back {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      color: #8172b9;
+      font-size: 12px;
+      font-weight: 700;
+      margin-bottom: 35px;
+    }
+
+    .booking-back svg {
+      width: 17px;
+      height: 17px;
+    }
+
+    .booking-layout {
+      display: grid;
+      grid-template-columns: .82fr 1.18fr;
+      background: #fff;
+      border: 1px solid #eeedf0;
+      border-radius: 28px;
+      overflow: hidden;
+      box-shadow: 0 25px 80px rgba(47,42,75,.07);
+    }
+
+    .booking-intro {
+      position: relative;
+      padding: 55px 42px;
+      background: #eae6f8;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .booking-eyebrow {
+      color: #8172b9;
+      font-size: 10px;
+      letter-spacing: 2px;
+      font-weight: 800;
+    }
+
+    .booking-intro h1 {
+      font-family: 'Manrope', sans-serif;
+      font-size: clamp(38px, 4vw, 53px);
+      line-height: 1.13;
+      letter-spacing: -2.5px;
+      margin-top: 27px;
+      font-weight: 800;
+    }
+
+    .booking-intro h1 span {
+      display: block;
+      color: #8172b9;
+    }
+
+    .booking-intro > p {
+      color: #777386;
+      font-size: 13px;
+      line-height: 1.9;
+      margin-top: 20px;
+      max-width: 340px;
+    }
+
+    .booking-illustration {
+      width: 210px;
+      height: 190px;
+      margin: 35px auto 25px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .booking-illustration svg {
+      overflow: visible;
+    }
+
+    .approval-note {
+      margin-top: auto;
+      padding: 20px;
+      background: rgba(255,255,255,.62);
+      border: 1px solid rgba(255,255,255,.7);
+      border-radius: 17px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .approval-note-head {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 12px;
+      font-weight: 800;
+      margin-bottom: 8px;
+    }
+
+    .approval-note-head svg {
+      width: 20px;
+      height: 20px;
+      color: #8172b9;
+    }
+
+    .approval-note p {
+      color: #777386;
+      font-size: 11px;
+      line-height: 1.8;
+    }
+
+    .booking-form-panel {
+      padding: 48px 48px 42px;
+    }
+
+    .booking-form-heading {
+      margin-bottom: 30px;
+    }
+
+    .booking-form-heading span {
+      color: #8172b9;
+      font-size: 9px;
+      letter-spacing: 1.8px;
+      font-weight: 800;
+    }
+
+    .booking-form-heading h2 {
+      font-family: 'Manrope', sans-serif;
+      font-size: 29px;
+      letter-spacing: -1px;
+      margin-top: 8px;
+      font-weight: 800;
+    }
+
+    .booking-form-heading p {
+      color: #9997a5;
+      font-size: 12px;
+      margin-top: 5px;
+    }
+
+    .booking-form {
+      display: flex;
+      flex-direction: column;
+      gap: 19px;
+    }
+
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .form-group label {
+      color: #464456;
+      font-size: 11px;
+      font-weight: 700;
+    }
+
+    .form-group label span {
+      color: #b4b1bd;
+      font-weight: 500;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      min-height: 49px;
+      padding: 13px 15px;
+      color: #29283a;
+      background: #faf9fc;
+      border: 1px solid #eceaf1;
+      border-radius: 11px;
+      outline: none;
+      font-family: 'DM Sans', sans-serif;
+      font-size: 12px;
+      transition: .25s ease;
+    }
+
+    .form-group textarea {
+      min-height: 105px;
+      resize: vertical;
+    }
+
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      border-color: #a99bd5;
+      background: white;
+      box-shadow: 0 0 0 4px rgba(140,123,199,.09);
+    }
+
+    .form-group input::placeholder,
+    .form-group textarea::placeholder {
+      color: #b6b3c0;
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 15px;
+    }
+
+    .booking-consent {
+      display: flex;
+      align-items: flex-start;
+      gap: 11px;
+      padding: 15px;
+      border-radius: 12px;
+      background: #f5f3fa;
+    }
+
+    .booking-consent input {
+      width: 16px;
+      height: 16px;
+      margin-top: 3px;
+      accent-color: #8172b9;
+      flex-shrink: 0;
+    }
+
+    .booking-consent label {
+      color: #777386;
+      font-size: 10px;
+      line-height: 1.8;
+      cursor: pointer;
+    }
+
+    .booking-submit {
+      width: 100%;
+      min-height: 53px;
+      border: 0;
+      border-radius: 12px;
+      color: white;
+      background: #8172b9;
+      font-size: 12px;
+      font-weight: 800;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      transition: .3s ease;
+    }
+
+    .booking-submit:hover {
+      background: #7161a9;
+      transform: translateY(-2px);
+      box-shadow: 0 10px 22px rgba(129,114,185,.2);
+    }
+
+    .booking-submit svg {
+      width: 17px;
+      height: 17px;
+    }
+
+    .booking-submit:disabled {
+      opacity: .6;
+      cursor: not-allowed;
+      transform: none;
+    }
+
+    .booking-status {
+      display: none;
+      padding: 13px 15px;
+      border-radius: 10px;
+      font-size: 11px;
+      line-height: 1.7;
+    }
+
+    .booking-status.show {
+      display: block;
+    }
+
+    .booking-status.success {
+      background: #e5f4eb;
+      color: #397454;
+    }
+
+    .booking-status.error {
+      background: #fce9e7;
+      color: #a34c43;
+    }
+
+    .booking-form-footnote {
+      text-align: center;
+      color: #aaa7b4;
+      font-size: 10px;
+    }
+
+    .booking-footer {
+      text-align: center;
+      margin-top: 30px;
+      color: #9997a5;
+      font-size: 10px;
+    }
+
+    .booking-footer strong {
+      color: #8172b9;
+    }
+
+    @media(max-width: 850px) {
+      .booking-layout {
+        grid-template-columns: 1fr;
+      }
+
+      .booking-intro {
+        padding: 38px;
+      }
+
+      .booking-intro h1 {
+        font-size: 43px;
+      }
+
+      .booking-illustration {
+        display: none;
+      }
+
+      .approval-note {
+        margin-top: 30px;
+      }
+
+      .booking-form-panel {
+        padding: 40px;
+      }
+    }
+
+    @media(max-width: 520px) {
+      .booking-page {
+        padding: 35px 0 55px;
+      }
+
+      .booking-container {
+        width: calc(100% - 28px);
+      }
+
+      .booking-intro {
+        padding: 30px 24px;
+      }
+
+      .booking-intro h1 {
+        font-size: 39px;
+      }
+
+      .booking-form-panel {
+        padding: 30px 22px;
+      }
+
+      .booking-form-heading h2 {
+        font-size: 25px;
+      }
+
+      .form-row {
+        grid-template-columns: 1fr;
+      }
+
+      .booking-back {
+        margin-bottom: 22px;
+      }
+    }
+  </style>
+
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+
+  <main class="booking-page">
+
+    <div class="booking-container">
+
+      <a href="index.html" class="booking-back">
+        <svg viewBox="0 0 24 24" fill="none">
+          <path d="M19 12H5M12 19L5 12L12 5"
+            stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        Back to homepage
+      </a>
+
+
+      <div class="booking-layout">
+
+        <!-- LEFT INTRO PANEL -->
+
+        <section class="booking-intro">
+
+          <span class="booking-eyebrow">
+            YOUR GENEROSITY STARTS HERE
+          </span>
+
+          <h1>
+            Make a meal
+            <span>meaningful.</span>
+          </h1>
+
+          <p>
+            Sponsor a meal for the community of Quvvathul Islam
+            Arabic College. Your kindness can make someone's
+            day more meaningful.
+          </p>
+
+
+          <div class="booking-illustration">
+
+            <svg viewBox="0 0 220 190" fill="none">
+
+              <circle cx="110" cy="95" r="88" fill="#DCD4F2"/>
+
+              <ellipse cx="110" cy="140" rx="69" ry="12"
+                fill="#C6BCE8"/>
+
+              <path d="M42 92C48 139 70 159 110 159C150 159 172 139 178 92H42Z"
+                fill="#B8E4D2" stroke="#669B80" stroke-width="2"/>
+
+              <ellipse cx="110" cy="92" rx="68" ry="19"
+                fill="#FFFDF9" stroke="#669B80" stroke-width="2"/>
+
+              <ellipse cx="110" cy="92" rx="51" ry="12"
+                fill="#F0D6AE"/>
+
+              <path d="M72 91C83 77 92 104 106 88C119 75 129 102 146 87"
+                stroke="#D29B70" stroke-width="5"
+                stroke-linecap="round"/>
+
+              <circle cx="89" cy="87" r="4" fill="#82B69B"/>
+              <circle cx="126" cy="84" r="4" fill="#82B69B"/>
+              <circle cx="137" cy="96" r="3" fill="#D99475"/>
+
+              <path d="M108 68C91 46 99 28 114 23C125 43 119 59 108 68Z"
+                fill="#82B69B"/>
+
+              <path d="M109 68C82 54 75 39 83 29C102 35 110 49 109 68Z"
+                fill="#A9D7BF"/>
+
+              <path d="M110 68C121 46 140 42 151 53C138 67 124 72 110 68Z"
+                fill="#6DA98D"/>
+
+              <path d="M110 68V36" stroke="#548E76"
+                stroke-width="1.8" stroke-linecap="round"/>
+
+            </svg>
+
+          </div>
+
+
+          <div class="approval-note">
+
+            <div class="approval-note-head">
+
+              <svg viewBox="0 0 24 24" fill="none">
+                <path d="M12 3L20 6V11C20 16 16.5 19.5 12 21C7.5 19.5 4 16 4 11V6L12 3Z"
+                  stroke="currentColor" stroke-width="1.7"/>
+                <path d="M8 12L11 15L16 9"
+                  stroke="currentColor" stroke-width="1.7"
+                  stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+
+              Approval comes first.
+
+            </div>
+
+            <p>
+              Your request is not confirmed immediately.
+              The Principal or authorised college staff must
+              approve it before the booking is confirmed.
+            </p>
+
+          </div>
+
+        </section>
+
+
+        <!-- RIGHT FORM PANEL -->
+
+        <section class="booking-form-panel">
+
+          <div class="booking-form-heading">
+
+            <span>SPONSORSHIP DETAILS</span>
+
+            <h2>Make your request.</h2>
+
+            <p>Please provide accurate information below.</p>
+
+          </div>
+
+
+          <form id="bookingForm" class="booking-form">
+
+            <!-- DONOR NAME -->
+
+            <div class="form-group">
+
+              <label for="donorName">Full Name</label>
+
+              <input
+                type="text"
+                id="donorName"
+                name="donor_name"
+                placeholder="Enter your full name"
+                autocomplete="name"
+                required
+                minlength="2"
+                maxlength="100"
+              >
+
+            </div>
+
+
+            <!-- PHONE -->
+
+            <div class="form-group">
+
+              <label for="phone">Phone Number</label>
+
+              <input
+                type="tel"
+                id="phone"
+                name="phone"
+                placeholder="Enter your contact number"
+                autocomplete="tel"
+                required
+                maxlength="20"
+              >
+
+            </div>
+
+
+            <!-- ADDRESS -->
+
+            <div class="form-group">
+
+              <label for="address">Address</label>
+
+              <input
+                type="text"
+                id="address"
+                name="address"
+                placeholder="Enter your complete address"
+                autocomplete="street-address"
+                required
+                maxlength="300"
+              >
+
+            </div>
+
+
+            <!-- MEAL AND DATE -->
+
+            <div class="form-row">
+
+              <div class="form-group">
+
+                <label for="mealType">Meal Category</label>
+
+                <select id="mealType" name="meal_type" required>
+
+                  <option value="">Select meal</option>
+                  <option value="Breakfast">Breakfast</option>
+                  <option value="Lunch">Lunch</option>
+                  <option value="Dinner">Dinner</option>
+                  <option value="Quraan Khwani">Quraan Khwani</option>
+
+                </select>
+
+              </div>
+
+
+              <div class="form-group">
+
+                <label for="mealDate">Preferred Date</label>
+
+                <input
+                  type="date"
+                  id="mealDate"
+                  name="meal_date"
+                  required
+                >
+
+              </div>
+
+            </div>
+
+
+            <!-- MESSAGE -->
+
+            <div class="form-group">
+
+              <label for="message">
+                Additional Message
+                <span>(Optional)</span>
+              </label>
+
+              <textarea
+                id="message"
+                name="message"
+                placeholder="Any additional information..."
+                maxlength="1000"
+              ></textarea>
+
+            </div>
+
+
+            <!-- CONSENT -->
+
+            <div class="booking-consent">
+
+              <input
+                type="checkbox"
+                id="bookingConsent"
+                name="consent"
+                required
+              >
+
+              <label for="bookingConsent">
+                I understand that this is a sponsorship request.
+                My booking will only be confirmed after approval
+                from the Principal or authorised college staff.
+              </label>
+
+            </div>
+
+
+            <!-- STATUS MESSAGE -->
+
+            <div
+              id="bookingStatus"
+              class="booking-status"
+              role="status"
+              aria-live="polite"
+            ></div>
+
+
+            <!-- SUBMIT -->
+
+            <button
+              type="submit"
+              id="bookingSubmit"
+              class="booking-submit"
+            >
+
+              Submit Sponsorship Request
+
+              <svg viewBox="0 0 24 24" fill="none">
+                <path d="M5 19L19 5M7 5H19V17"
+                  stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+
+            </button>
+
+
+            <p class="booking-form-footnote">
+              Your request will remain pending until approved.
+            </p>
+
+          </form>
+
+        </section>
+
+      </div>
+
+
+      <footer class="booking-footer">
+        © 2026 <strong>DASTARKHWAN</strong> · Quvvathul Islam Arabic College
+      </footer>
+
+    </div>
+
+  </main>
+
+
+  <script type="module" src="js/booking.js"></script>
+
+</body>
+</html>

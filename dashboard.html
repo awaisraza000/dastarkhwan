@@ -1,0 +1,569 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f7f6fc">
+  <title>Dashboard | DASTARKHWAN</title>
+  <link rel="stylesheet" href="css/dashboard.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+
+  <div class="dashboard">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar" id="sidebar">
+
+      <a href="index.html" class="brand">
+        <div class="brand-logo">
+          <img src="assets/college-logo.svg" alt="College Logo">
+        </div>
+
+        <div class="brand-text">
+          <strong>DASTARKHWAN</strong>
+          <span>COLLEGE FOOD PORTAL</span>
+        </div>
+      </a>
+
+      <div class="sidebar-label">WORKSPACE</div>
+
+      <nav class="sidebar-nav">
+
+        <a href="#overview" class="nav-link active">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+            <rect x="3" y="3" width="8" height="8" rx="2"/>
+            <rect x="13" y="3" width="8" height="5" rx="2"/>
+            <rect x="13" y="10" width="8" height="11" rx="2"/>
+            <rect x="3" y="13" width="8" height="8" rx="2"/>
+          </svg>
+          Overview
+        </a>
+
+        <a href="#bookings" class="nav-link">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+            <rect x="4" y="5" width="16" height="16" rx="2"/>
+            <path d="M8 3v4M16 3v4M4 10h16"/>
+            <path d="m9 15 2 2 4-4"/>
+          </svg>
+          Bookings
+          <span class="nav-count" id="pendingNavCount">—</span>
+        </a>
+
+        <a href="#management" class="nav-link principal-only">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+            <circle cx="12" cy="12" r="9"/>
+            <path d="M12 8v8M8 12h8"/>
+          </svg>
+          Management
+        </a>
+
+        <a href="#staffManagement" class="nav-link principal-only">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+            <circle cx="9" cy="8" r="4"/>
+            <path d="M2 21a7 7 0 0 1 14 0M19 8v6m-3-3h6"/>
+          </svg>
+          Staff Accounts
+        </a>
+
+        <a href="#accountSettings" class="nav-link">
+  <svg
+    xmlns="http://www.w3.org/2000/svg"
+    width="18"
+    height="18"
+    viewBox="0 0 24 24"
+    fill="none"
+    stroke="currentColor"
+    stroke-width="1.7"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+    aria-label="Settings"
+>
+    <circle cx="12" cy="12" r="3"/>
+    <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/>
+</svg>
+  Account Settings
+</a>
+
+        <a href="index.html" class="nav-link">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+            <path d="M3 11 12 3l9 8"/>
+            <path d="M5 10v10h14V10M9 20v-6h6v6"/>
+          </svg>
+          Visit Website
+        </a>
+
+      </nav>
+
+      <div class="sidebar-bottom">
+        <button type="button" class="logout-button" id="logoutButton">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <path d="M10 17l5-5-5-5M15 12H3"/>
+            <path d="M12 3h7a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-7"/>
+          </svg>
+          <span>Sign Out</span>
+        </button>
+      </div>
+
+    </aside>
+
+    <!-- MAIN AREA -->
+    <main class="main-area">
+
+      <header class="topbar">
+
+        <div class="topbar-left">
+
+          <button class="mobile-menu" id="mobileMenu" aria-label="Open navigation">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M4 7h16M4 12h16M4 17h16"/>
+            </svg>
+          </button>
+
+          <div>
+            <div class="breadcrumb">Workspace / Dashboard</div>
+            <h1>Dashboard Overview</h1>
+          </div>
+
+        </div>
+
+        <div class="topbar-right">
+
+          <div class="date-display" id="currentDate">Loading date...</div>
+
+          <div class="profile">
+            <div class="profile-avatar">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                <circle cx="12" cy="8" r="4"/>
+                <path d="M4 21a8 8 0 0 1 16 0"/>
+              </svg>
+            </div>
+
+            <div class="profile-details">
+              <strong id="dashboardUser">Loading...</strong>
+              <span>Authorized Account</span>
+            </div>
+          </div>
+
+        </div>
+
+      </header>
+
+      <div class="page-content">
+
+        <!-- WELCOME -->
+        <section class="welcome-panel" id="overview">
+
+          <div class="welcome-content">
+            <span class="welcome-tag">DASTARKHWAN MANAGEMENT</span>
+
+            <h2>Every meal begins<br>with a good intention.</h2>
+
+            <p>
+              Manage meal sponsorship requests, coordinate arrangements
+              and make every contribution count.
+            </p>
+
+            <a href="#bookings" class="welcome-button">
+              Manage Bookings
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M5 12h14M13 6l6 6-6 6"/>
+              </svg>
+            </a>
+          </div>
+
+          <div class="welcome-illustration">
+            <svg viewBox="0 0 180 180" fill="none">
+              <circle cx="90" cy="90" r="78" fill="#ffffff" opacity=".55"/>
+              <circle cx="90" cy="90" r="61" fill="#E5DFFF"/>
+              <path d="M47 103h86l-9 36H56l-9-36Z" fill="#9A8AE6"/>
+              <path d="M58 100c0-20 14-36 32-36s32 16 32 36" stroke="#7765C9" stroke-width="5" stroke-linecap="round"/>
+              <path d="M74 56c-7-10 5-14 0-24M95 53c-7-10 5-14 0-24" stroke="#E4A18C" stroke-width="4" stroke-linecap="round"/>
+              <path d="M43 145h94" stroke="#7765C9" stroke-width="4" stroke-linecap="round"/>
+              <path d="M37 43l5 5 5-5M137 60l5 5 5-5" stroke="#E4A18C" stroke-width="3" stroke-linecap="round"/>
+            </svg>
+          </div>
+
+        </section>
+
+        <!-- STATISTICS -->
+        <section class="stats-grid">
+
+          <article class="stat-card">
+            <div class="stat-top">
+              <span>Total Bookings</span>
+              <div class="stat-icon purple">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                  <rect x="4" y="5" width="16" height="16" rx="2"/>
+                  <path d="M8 3v4M16 3v4M4 10h16"/>
+                </svg>
+              </div>
+            </div>
+            <strong id="totalBookings">—</strong>
+            <small>All booking requests</small>
+          </article>
+
+          <article class="stat-card">
+            <div class="stat-top">
+              <span>Pending Requests</span>
+              <div class="stat-icon peach">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                  <circle cx="12" cy="12" r="9"/>
+                  <path d="M12 7v5l3 2"/>
+                </svg>
+              </div>
+            </div>
+            <strong id="pendingBookings">—</strong>
+            <small>Awaiting approval</small>
+          </article>
+
+          <article class="stat-card">
+            <div class="stat-top">
+              <span>Approved</span>
+              <div class="stat-icon mint">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                  <circle cx="12" cy="12" r="9"/>
+                  <path d="m8 12 3 3 5-6"/>
+                </svg>
+              </div>
+            </div>
+            <strong id="approvedBookings">—</strong>
+            <small>Approved meal bookings</small>
+          </article>
+
+          <article class="stat-card">
+            <div class="stat-top">
+              <span>Rejected</span>
+              <div class="stat-icon rose">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                  <circle cx="12" cy="12" r="9"/>
+                  <path d="m9 9 6 6m0-6-6 6"/>
+                </svg>
+              </div>
+            </div>
+            <strong id="rejectedBookings">—</strong>
+            <small>Rejected requests</small>
+          </article>
+
+        </section>
+
+        <!-- BOOKINGS -->
+        <section class="bookings-section" id="bookings">
+
+          <div class="section-heading">
+            <div>
+              <span class="section-eyebrow">REQUEST MANAGEMENT</span>
+              <h2>Meal Bookings</h2>
+              <p>Review and manage donor booking requests.</p>
+            </div>
+
+            <button class="refresh-button" id="refreshBookings">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M20 7v5h-5M4 17v-5h5"/>
+                <path d="M5.5 9a7 7 0 0 1 12-2L20 12M4 12l2.5 5a7 7 0 0 0 12-2"/>
+              </svg>
+              Refresh
+            </button>
+          </div>
+
+          <div id="dashboardMessage" class="dashboard-message" role="status" aria-live="polite"></div>
+
+          <div class="booking-toolbar">
+
+            <div class="search-box">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <circle cx="11" cy="11" r="7"/>
+                <path d="m16 16 5 5"/>
+              </svg>
+              <input type="search" id="bookingSearch" placeholder="Search donor or phone...">
+            </div>
+
+            <select id="statusFilter" aria-label="Filter by status">
+              <option value="all">All Status</option>
+              <option value="pending">Pending</option>
+              <option value="approved">Approved</option>
+              <option value="rejected">Rejected</option>
+              <option value="cancelled">Cancelled</option>
+            </select>
+
+            <select id="mealFilter" aria-label="Filter by meal">
+              <option value="all">All Meals</option>
+              <option value="Breakfast">Breakfast</option>
+              <option value="Lunch">Lunch</option>
+              <option value="Dinner">Dinner</option>
+              <option value="Quraan Khwani">Quraan Khwani</option>
+            </select>
+
+          </div>
+
+          <div id="bookingList" class="booking-grid">
+            <div class="loading-state">
+              <span class="loader"></span>
+              Loading booking requests...
+            </div>
+          </div>
+
+        </section>
+
+        <!-- PRINCIPAL MANAGEMENT -->
+        <section class="management-section principal-only" id="management">
+
+          <div class="section-heading">
+            <div>
+              <span class="section-eyebrow">ADMINISTRATION</span>
+              <h2>System Management</h2>
+              <p>Manage the public booking system.</p>
+            </div>
+          </div>
+
+          <div class="management-card">
+            <div class="management-info">
+              <div class="management-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                  <rect x="3" y="5" width="18" height="14" rx="3"/>
+                  <path d="M8 12h8M12 8v8"/>
+                </svg>
+              </div>
+              <div>
+                <strong>Public Booking System</strong>
+                <p>Booking availability settings will appear here.</p>
+              </div>
+            </div>
+            <span class="coming-soon">SETUP REQUIRED</span>
+          </div>
+
+        </section>
+
+        <!-- STAFF MANAGEMENT -->
+        <section class="management-section principal-only" id="staffManagement">
+
+          <div class="section-heading">
+            <div>
+              <span class="section-eyebrow">ADMINISTRATION</span>
+              <h2>Staff Management</h2>
+              <p>Create and manage authorized staff accounts.</p>
+            </div>
+          </div>
+
+          <div class="management-card staff-create-card">
+
+            <div class="management-info">
+              <div class="management-icon mint-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                  <circle cx="9" cy="8" r="4"/>
+                  <path d="M2 21a7 7 0 0 1 14 0M19 8v6m-3-3h6"/>
+                </svg>
+              </div>
+              <div>
+                <strong>Create Staff Account</strong>
+                <p>Set a unique username and temporary password for a staff member.</p>
+              </div>
+            </div>
+
+            <form id="createStaffForm" class="staff-form">
+
+              <div class="staff-form-grid">
+
+                <div class="staff-field">
+                  <label for="staffUsername">Staff Username</label>
+                  <input type="text" id="staffUsername" name="username"
+                    placeholder="e.g. staff_01" minlength="3" maxlength="30"
+                    pattern="[a-zA-Z0-9_]+" autocomplete="off" required>
+                  <small>Letters, numbers and underscore only.</small>
+                </div>
+
+                <div class="staff-field">
+                  <label for="staffPassword">Temporary Password</label>
+                  <input type="password" id="staffPassword" name="password"
+                    placeholder="Enter a strong password" minlength="8"
+                    maxlength="72" autocomplete="new-password" required>
+                  <small>At least 8 characters.</small>
+                </div>
+
+              </div>
+
+              <div id="staffFormMessage" class="dashboard-message" role="status" aria-live="polite"></div>
+
+              <button type="submit" id="createStaffButton" class="refresh-button">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M12 5v14M5 12h14"/>
+                </svg>
+                Create Staff Account
+              </button>
+
+            </form>
+
+          </div>
+
+          <div class="management-card staff-list-card">
+
+            <div class="management-info">
+              <div class="management-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                  <circle cx="9" cy="8" r="4"/>
+                  <path d="M2 21a7 7 0 0 1 14 0M17 11a4 4 0 0 0 0-7M19 14a6 6 0 0 1 3 5"/>
+                </svg>
+              </div>
+              <div>
+                <strong>Staff Accounts</strong>
+                <p>Staff account directory.</p>
+              </div>
+            </div>
+
+            <div id="staffListMessage" class="dashboard-message" role="status">
+              Staff directory will load after the account management script is connected.
+            </div>
+
+            <div id="staffList" class="staff-list"></div>
+
+          </div>
+
+        </section>
+
+        <!-- ACCOUNT SETTINGS -->
+<section class="management-section" id="accountSettings">
+
+  <div class="section-heading">
+    <div>
+      <span class="section-eyebrow">PERSONAL ACCOUNT</span>
+      <h2>Account Settings</h2>
+      <p>Manage your login credentials securely.</p>
+    </div>
+  </div>
+
+  <div class="management-card account-settings-card">
+
+    <div class="management-info">
+      <div class="management-icon">
+        <svg viewBox="0 0 24 24" fill="none"
+          stroke="currentColor" stroke-width="1.7">
+          <circle cx="12" cy="8" r="4"/>
+          <path d="M4 21a8 8 0 0 1 16 0"/>
+        </svg>
+      </div>
+
+      <div>
+        <strong>Update Username</strong>
+        <p>Change the username used to sign in.</p>
+      </div>
+    </div>
+
+    <form id="updateUsernameForm" class="staff-form">
+
+      <div class="staff-field">
+        <label for="newUsername">New Username</label>
+        <input
+          type="text"
+          id="newUsername"
+          minlength="3"
+          maxlength="40"
+          pattern="[a-z0-9._-]+"
+          placeholder="Enter new username"
+          autocomplete="username"
+          required
+        >
+        <small>Use lowercase letters, numbers, dots, underscores or hyphens.</small>
+      </div>
+
+      <div id="usernameUpdateMessage"
+        class="dashboard-message"
+        role="status"></div>
+
+      <button type="submit" class="refresh-button" id="updateUsernameButton">
+        Update Username
+      </button>
+
+    </form>
+
+    <div class="staff-divider"></div>
+
+    <div class="management-info">
+      <div class="management-icon mint-icon">
+        <svg viewBox="0 0 24 24" fill="none"
+          stroke="currentColor" stroke-width="1.7">
+          <rect x="4" y="10" width="16" height="11" rx="2"/>
+          <path d="M8 10V7a4 4 0 0 1 8 0v3"/>
+          <path d="M12 14v3"/>
+        </svg>
+      </div>
+
+      <div>
+        <strong>Change Password</strong>
+        <p>Choose a new password for your account.</p>
+      </div>
+    </div>
+
+    <form id="updatePasswordForm" class="staff-form">
+
+      <div class="staff-field">
+        <label for="currentPassword">Current Password</label>
+        <input
+          type="password"
+          id="currentPassword"
+          placeholder="Enter current password"
+          autocomplete="current-password"
+          required
+        >
+      </div>
+
+      <div class="staff-field">
+        <label for="newPassword">New Password</label>
+        <input
+          type="password"
+          id="newPassword"
+          minlength="8"
+          maxlength="72"
+          placeholder="Enter new password"
+          autocomplete="new-password"
+          required
+        >
+      </div>
+
+      <div class="staff-field">
+        <label for="confirmNewPassword">Confirm New Password</label>
+        <input
+          type="password"
+          id="confirmNewPassword"
+          minlength="8"
+          maxlength="72"
+          placeholder="Confirm new password"
+          autocomplete="new-password"
+          required
+        >
+      </div>
+
+      <div id="passwordUpdateMessage"
+        class="dashboard-message"
+        role="status"></div>
+
+      <button type="submit" class="refresh-button" id="updatePasswordButton">
+        Update Password
+      </button>
+
+    </form>
+
+  </div>
+
+</section>
+
+        <!-- FOOTER -->
+        <footer class="dashboard-footer">
+          <span>© <span data-current-year></span> DASTARKHWAN</span>
+          <span>Quvvathul Islam Arabic College</span>
+        </footer>
+
+      </div>
+    </main>
+
+  </div>
+
+  <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+  <script type="module" src="js/dashboard.js"></script>
+  <script type="module" src="js/staff.js"></script>
+
+</body>
+</html>

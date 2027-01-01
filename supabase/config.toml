@@ -1,0 +1,7 @@
+[functions.username-login]
+verify_jwt = false
+
+[functions.create-staff]
+verify_jwt = true
+import_map = "./functions/create-staff/deno.json"
+entrypoint = "./functions/create-staff/index.ts"

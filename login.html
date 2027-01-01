@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#FAF9F7">
+
+    <title>Staff Login — DASTARKHWAN</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/login.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body class="auth-page">
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+
+        <a href="index.html" class="brand">
+            
+        <span class="brand-mark">
+            <img
+                src="assets/college-logo.svg"
+                alt="DASTARKHWAN Logo"
+                class="brand-logo"
+            >
+        </span>
+
+
+            <span class="brand-text">
+                <strong>DASTARKHWAN</strong>
+                <small>QUVVATHUL ISLAM ARABIC COLLEGE</small>
+            </span>
+        </a>
+
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="index.html#about">Our Story</a>
+            <a href="booking.html" class="nav-cta">
+                Sponsor a Meal
+                <span>↗</span>
+            </a>
+        </nav>
+
+    </header>
+
+
+    <!-- LOGIN MAIN -->
+    <main class="login-wrap">
+
+        <!-- LEFT SECTION -->
+        <section class="login-visual">
+
+            <span class="eyebrow">STAFF ACCESS PORTAL</span>
+
+            <h1>
+                Welcome<br>
+                <span>back.</span>
+            </h1>
+
+            <p>
+                Every meal shared carries a story of kindness.
+                Sign in to manage sponsorship requests and
+                help keep the spirit of giving alive.
+            </p>
+
+            <div class="login-note">
+
+                <div class="note-icon">
+                    <svg viewBox="0 0 24 24" fill="none"
+                         stroke="currentColor" stroke-width="1.8">
+                        <path d="M12 3 3.5 7v5c0 5 3.5 8 8.5 9 5-1 8.5-4 8.5-9V7L12 3Z"/>
+                        <path d="m8.5 12 2.3 2.3 4.7-5"/>
+                    </svg>
+                </div>
+
+                <div>
+                    <strong>Authorized access only</strong>
+                    <p>For Principal and approved college staff.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- LOGIN FORM -->
+        <section class="login-panel">
+
+            <div class="panel-top">
+                <span class="panel-label">STAFF PORTAL</span>
+
+                <div class="panel-icon">
+                    <svg viewBox="0 0 24 24" fill="none"
+                         stroke="currentColor" stroke-width="1.7">
+                        <rect x="5" y="10" width="14" height="11" rx="2"/>
+                        <path d="M8 10V7a4 4 0 0 1 8 0v3"/>
+                        <path d="M12 14v3"/>
+                    </svg>
+                </div>
+            </div>
+
+            <h2>Sign in</h2>
+
+            <p class="panel-description">
+                Enter your staff username and password to continue.
+            </p>
+
+
+            <form id="loginForm">
+
+                <!-- USERNAME -->
+                <div class="field">
+
+                    <label for="username">Username</label>
+
+                    <div class="input-icon">
+
+                        <svg viewBox="0 0 24 24" fill="none"
+                             stroke="currentColor" stroke-width="1.7">
+                            <circle cx="12" cy="8" r="4"/>
+                            <path d="M4 21a8 8 0 0 1 16 0"/>
+                        </svg>
+
+                        <input
+                            type="text"
+                            id="username"
+                            name="username"
+                            placeholder="Enter your username"
+                            autocomplete="username"
+                            required
+                        >
+
+                    </div>
+                </div>
+
+
+                <!-- PASSWORD -->
+                <div class="field">
+
+                    <label for="password">Password</label>
+
+                    <div class="input-icon">
+
+                        <svg viewBox="0 0 24 24" fill="none"
+                             stroke="currentColor" stroke-width="1.7">
+                            <rect x="4" y="10" width="16" height="11" rx="2"/>
+                            <path d="M8 10V7a4 4 0 0 1 8 0v3"/>
+                        </svg>
+
+                        <input
+                            type="password"
+                            id="password"
+                            name="password"
+                            placeholder="Enter your password"
+                            autocomplete="current-password"
+                            required
+                        >
+
+                        <button
+                            type="button"
+                            class="toggle-password"
+                            id="togglePassword"
+                            aria-label="Show password"
+                        >
+                            <svg id="eyeIcon" viewBox="0 0 24 24"
+                                 fill="none" stroke="currentColor"
+                                 stroke-width="1.7">
+                                <path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/>
+                                <circle cx="12" cy="12" r="3"/>
+                            </svg>
+                        </button>
+
+                    </div>
+                </div>
+
+
+                <!-- REMEMBER -->
+                <div class="login-remember">
+                    <label>
+                        <input type="checkbox" id="rememberMe">
+                        <span>Remember me</span>
+                    </label>
+                </div>
+
+
+                <!-- SUBMIT -->
+                <button
+                    type="submit"
+                    class="btn btn-primary full"
+                    id="loginSubmit"
+                >
+                    <span>Sign In to Dashboard</span>
+
+                    <svg viewBox="0 0 24 24" fill="none"
+                         stroke="currentColor" stroke-width="1.8">
+                        <path d="M5 12h14"/>
+                        <path d="m13 6 6 6-6 6"/>
+                    </svg>
+                </button>
+
+
+                <!-- STATUS -->
+                <div
+                    id="loginStatus"
+                    class="form-message"
+                    role="status"
+                    aria-live="polite"
+                ></div>
+
+            </form>
+
+
+            <!-- SECURITY -->
+            <div class="login-security">
+
+                <svg viewBox="0 0 24 24" fill="none"
+                     stroke="currentColor" stroke-width="1.7">
+                    <path d="M12 3 3.5 7v5c0 5 3.5 8 8.5 9 5-1 8.5-4 8.5-9V7L12 3Z"/>
+                    <path d="m8.5 12 2.3 2.3 4.7-5"/>
+                </svg>
+
+                <p>
+                    Your account is protected. Only authorized
+                    college personnel can access this portal.
+                </p>
+
+            </div>
+
+            <div class="form-foot">
+                <p>DASTARKHWAN · A community initiative</p>
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="auth-footer">
+        <p>
+            © <span id="currentYear"></span>
+            DASTARKHWAN · Quvvathul Islam Arabic College
+        </p>
+    </footer>
+
+
+    <!-- PASSWORD TOGGLE -->
+    <script>
+        const passwordInput = document.getElementById("password");
+        const togglePassword = document.getElementById("togglePassword");
+
+        togglePassword.addEventListener("click", () => {
+            const isHidden = passwordInput.type === "password";
+
+            passwordInput.type = isHidden ? "text" : "password";
+
+            togglePassword.setAttribute(
+                "aria-label",
+                isHidden ? "Hide password" : "Show password"
+            );
+        });
+
+        document.getElementById("currentYear").textContent =
+            new Date().getFullYear();
+    </script>
+
+    <script type="module" src="js/auth.js"></script>
+
+</body>
+</html>
