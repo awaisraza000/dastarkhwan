@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://dastarkhwan-bj6h.onrender.com/sitemap.xml
